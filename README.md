@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Aishwarya 👋
 
-<!--
-**aishwarya-zubre06/aishwarya-zubre06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Projects
 
-Here are some ideas to get you started:
+### Menstrual Health Analytics Dashboard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A Python-based healthcare analytics application built using Streamlit.
+
+Features:
+- Menstrual cycle tracking
+- Health data analytics
+- Period prediction
+- Personalized recommendations
+- Interactive dashboard
+
+Technologies:
+- Python
+- Streamlit
+- Pandas
+- SQLite
+- Machine Learning
+
+Repository:
+https://github.com/aishwarya-zubre06/Menstrual-Health-Analytics-Dashboard
